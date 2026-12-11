@@ -46,6 +46,8 @@ export default function LeadForm({ variant, title, subtitle }: LeadFormProps) {
   const [consent, setConsent] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [consentError, setConsentError] = useState('');
+  const [sending, setSending] = useState(false);
+  const [sendError, setSendError] = useState('');
 
   const set = (key: string, val: string) => {
     setValues((prev) => ({ ...prev, [key]: val }));
@@ -72,7 +74,7 @@ export default function LeadForm({ variant, title, subtitle }: LeadFormProps) {
     return errs;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     const errs = validate();
     setErrors(errs);
@@ -82,7 +84,26 @@ export default function LeadForm({ variant, title, subtitle }: LeadFormProps) {
       setConsentError('');
     }
     if (Object.keys(errs).length === 0 && consent) {
-      setSubmitted(true);
+      setSending(true);
+      setSendError('');
+      try {
+        const body = new URLSearchParams({
+          'form-name': `gpx-${variant}`,
+          ...values,
+          consent: 'yes',
+        }).toString();
+        const res = await fetch('/__forms.html', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body,
+        });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        setSubmitted(true);
+      } catch {
+        setSendError('Η αποστολή απέτυχε. Δοκιμάστε ξανά ή στείλτε μας email στο sales@gpxgas.gr.');
+      } finally {
+        setSending(false);
+      }
     }
   };
 
@@ -372,15 +393,17 @@ export default function LeadForm({ variant, title, subtitle }: LeadFormProps) {
               </span>
             </label>
             {consentError && <p id="consent-error" className="form-error" role="alert">{consentError}</p>}
+            {sendError && <p className="form-error" role="alert">{sendError}</p>}
           </div>
         </div>
 
         <button
           type="submit"
-          className="btn-primary mt-6 w-full justify-center text-sm font-700"
+          disabled={sending}
+          className="btn-primary mt-6 w-full justify-center text-sm font-700 disabled:opacity-60"
           style={{ fontWeight: 700 }}
         >
-          Αποστολή αιτήματος
+          {sending ? 'Αποστολή…' : 'Αποστολή αιτήματος'}
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
         </button>
       </form>

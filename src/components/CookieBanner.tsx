@@ -59,7 +59,7 @@ export default function CookieBanner() {
         {!showSettings ? (
           <div className="flex flex-col md:flex-row items-start md:items-center gap-4">
             <p className="text-sm text-white/80 flex-1 leading-relaxed">
-              Χρησιμοποιούμε cookies για τη βασική λειτουργία του ιστότοπου. Δεν φορτώνουμε analytics ή cookies τρίτων χωρίς τη συγκατάθεσή σας.{' '}
+              Χρησιμοποιούμε μόνο απαραίτητα cookies για τη βασική λειτουργία του ιστότοπου. Δεν χρησιμοποιούμε analytics ή cookies τρίτων.{' '}
               <Link href="/cookies" className="underline hover:text-white focus-ring">
                 Πολιτική Cookies
               </Link>
@@ -95,10 +95,6 @@ export default function CookieBanner() {
                 <input type="checkbox" checked disabled className="w-4 h-4 accent-accent" aria-label="Απαραίτητα cookies (πάντα ενεργά)" />
                 <span>Απαραίτητα cookies (πάντα ενεργά)</span>
               </label>
-              <label className="flex items-center gap-3 text-sm text-white/80">
-                <input type="checkbox" id="analytics-consent-checkbox" className="w-4 h-4" aria-label="Analytics cookies (rocket-web.js)" />
-                <span>Analytics cookies (rocket-web.js — μετρήσεις επισκεψιμότητας)</span>
-              </label>
             </div>
             <div className="flex gap-3">
               <button
@@ -109,14 +105,7 @@ export default function CookieBanner() {
                 Απόρριψη όλων
               </button>
               <button
-                onClick={() => {
-                  const cb = document.getElementById('analytics-consent-checkbox') as HTMLInputElement | null;
-                  if (cb?.checked) {
-                    accept();
-                  } else {
-                    reject();
-                  }
-                }}
+                onClick={accept}
                 className="text-xs font-700 bg-accent text-white px-4 py-2 hover:bg-accent-hover transition-colors focus-ring"
                 style={{ fontWeight: 700 }}
               >

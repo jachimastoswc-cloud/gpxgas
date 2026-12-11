@@ -52,12 +52,6 @@ export default function CookiesPage() {
                         <td className="p-3 border-b border-border align-top">6 μήνες</td>
                         <td className="p-3 border-b border-border align-top">GPX GAS (απαραίτητο)</td>
                       </tr>
-                      <tr>
-                        <td className="p-3 align-top"><code>rocket-web.js</code></td>
-                        <td className="p-3 align-top">Μέτρηση επισκεψιμότητας ιστότοπου (analytics) μέσω της πλατφόρμας Rocket — φορτώνεται μόνο μετά από ρητή αποδοχή</td>
-                        <td className="p-3 align-top">Διάρκεια συνεδρίας / session</td>
-                        <td className="p-3 align-top">Rocket (appanalytics.rocket.new) — analytics τρίτου</td>
-                      </tr>
                     </tbody>
                   </table>
                 </div>
