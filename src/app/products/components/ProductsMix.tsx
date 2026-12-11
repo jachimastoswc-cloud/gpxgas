@@ -16,7 +16,7 @@ export default function ProductsMix() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-start">
           <div className="relative h-72 lg:h-full min-h-64 border border-border overflow-hidden order-2 lg:order-1">
             <AppImage
-              src="https://img.rocket.new/generatedImages/rocket_gen_img_4f8e6fe7d-1789724432094.png"
+              src="/assets/images/site/rocket_gen_img_4f8e6fe7d-1789724432094.png"
               alt="Βιομηχανικός λέβητας θέρμανσης — εγκαταστάσεις κεντρικής θέρμανσης με υγραέριο"
               fill
               className="object-cover"

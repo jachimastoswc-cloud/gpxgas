@@ -11,7 +11,7 @@ export default function HeroSection() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_442ac139f-1789724431125.png"
+          src="/assets/images/site/rocket_gen_img_442ac139f-1789724431125.png"
           alt="Βιομηχανικές εγκαταστάσεις υγραερίου — δεξαμενές προπανίου σε βιομηχανικό περιβάλλον"
           fill
           priority

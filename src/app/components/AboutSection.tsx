@@ -29,7 +29,7 @@ export default function AboutSection() {
           {/* Image */}
           <div className="relative h-80 lg:h-96 border border-border overflow-hidden">
             <AppImage
-              src="https://img.rocket.new/generatedImages/rocket_gen_img_1d502f31c-1773090206069.png"
+              src="/assets/images/site/rocket_gen_img_1d502f31c-1773090206069.png"
               alt="Βιομηχανική δεξαμενή υγραερίου προπανίου — εξωτερική αποθήκευση σε βιομηχανικό χώρο"
               fill
               className="object-cover"

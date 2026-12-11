@@ -7,7 +7,7 @@ export default function BusinessHero() {
     <section className="relative min-h-[70vh] flex items-end overflow-hidden" aria-label="Υγραέριο για Επιχειρήσεις">
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_1a44f4ca3-1772103292622.png"
+          src="/assets/images/site/rocket_gen_img_1a44f4ca3-1772103292622.png"
           alt="Επαγγελματική κουζίνα εστιατορίου με φλόγες — βιομηχανικός εξοπλισμός μαγειρικής που λειτουργεί με προπάνιο"
           fill
           priority

@@ -7,7 +7,7 @@ export default function HouseholdsHero() {
     <section className="relative min-h-[70vh] flex items-end overflow-hidden" aria-label="Υγραέριο θέρμανσης για κατοικίες">
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_4ae5eb903-1789724432380.png"
+          src="/assets/images/site/rocket_gen_img_4ae5eb903-1789724432380.png"
           alt="Ζεστό σαλόνι κατοικίας το χειμώνα — ζεστό οικιακό περιβάλλον με θέρμανση από υγραέριο"
           fill
           priority

@@ -53,7 +53,7 @@ export default function ProductsPropane() {
 
           <div className="relative h-80 lg:h-full min-h-64 border border-border overflow-hidden">
             <AppImage
-              src="https://img.rocket.new/generatedImages/rocket_gen_img_1cc6fe877-1773090205226.png"
+              src="/assets/images/site/rocket_gen_img_1cc6fe877-1773090205226.png"
               alt="Φιάλες προπανίου — κυλινδρικές βιομηχανικές φιάλες αερίου σε γκρι και λευκό χρώμα"
               fill
               className="object-cover"

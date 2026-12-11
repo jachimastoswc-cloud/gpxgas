@@ -7,7 +7,7 @@ const cards = [
   href: '/business',
   label: 'Για Επιχειρήσεις',
   copy: 'Προμήθεια υγραερίου για θέρμανση, μαγειρική και παραγωγικές διαδικασίες, σε ποσότητες που ταιριάζουν στη λειτουργία σας.',
-  imgSrc: "https://img.rocket.new/generatedImages/rocket_gen_img_1d1db1e23-1764754650454.png",
+  imgSrc: "/assets/images/site/rocket_gen_img_1d1db1e23-1764754650454.png",
   imgAlt: 'Εμπορική κουζίνα εστιατορίου — επαγγελματικός εξοπλισμός μαγειρικής που λειτουργεί με υγραέριο',
   accentClass: 'bg-accent-business'
 },
@@ -15,7 +15,7 @@ const cards = [
   href: '/households',
   label: 'Για Κατοικίες',
   copy: 'Υγραέριο θέρμανσης για το σπίτι, με προγραμματισμένες παραδόσεις μέσω του δικτύου διανομής μας.',
-  imgSrc: "https://img.rocket.new/generatedImages/rocket_gen_img_4104380cf-1789724432173.png",
+  imgSrc: "/assets/images/site/rocket_gen_img_4104380cf-1789724432173.png",
   imgAlt: 'Ζεστό οικιακό περιβάλλον — σαλόνι σπιτιού με θέρμανση από υγραέριο',
   accentClass: 'bg-accent-household'
 },
@@ -23,7 +23,7 @@ const cards = [
   href: '/resellers',
   label: 'Για Μεταπωλητές',
   copy: 'Χονδρική διάθεση υγραερίου, με αξιοποίηση του δικτύου συνεργαζόμενων δεξαμενισμών και δυνατότητα φόρτωσης από διυλιστήρια.',
-  imgSrc: "https://img.rocket.new/generatedImages/rocket_gen_img_46a05e979-1789724431284.png",
+  imgSrc: "/assets/images/site/rocket_gen_img_46a05e979-1789724431284.png",
   imgAlt: 'Βιομηχανικές δεξαμενές αποθήκευσης υγραερίου — εγκαταστάσεις δεξαμενισμού',
   accentClass: 'bg-accent-reseller'
 }];

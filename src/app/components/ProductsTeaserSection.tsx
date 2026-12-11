@@ -33,7 +33,7 @@ export default function ProductsTeaserSection() {
           <div className="md:col-span-2 border border-border bg-card group overflow-hidden flex flex-col">
             <div className="relative h-64 overflow-hidden">
               <AppImage
-                src="https://img.rocket.new/generatedImages/rocket_gen_img_123aab65b-1767379281866.png"
+                src="/assets/images/site/rocket_gen_img_123aab65b-1767379281866.png"
                 alt="Κυλινδρικές φιάλες προπανίου — βιομηχανικές φιάλες υγραερίου σε αποθηκευτικό χώρο"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -60,7 +60,7 @@ export default function ProductsTeaserSection() {
           <div className="border border-border bg-card group overflow-hidden flex flex-col">
             <div className="relative h-40 overflow-hidden">
               <AppImage
-                src="https://img.rocket.new/generatedImages/rocket_gen_img_40bfe0634-1789724431373.png"
+                src="/assets/images/site/rocket_gen_img_40bfe0634-1789724431373.png"
                 alt="Εγκαταστάσεις θέρμανσης — βιομηχανικός λέβητας με υγραέριο θέρμανσης"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
@@ -84,7 +84,7 @@ export default function ProductsTeaserSection() {
           <div className="md:col-span-3 border border-border bg-card group overflow-hidden flex flex-col md:flex-row">
             <div className="relative h-48 md:h-auto md:w-64 overflow-hidden shrink-0">
               <AppImage
-                src="https://img.rocket.new/generatedImages/rocket_gen_img_107b11331-1784030037135.png"
+                src="/assets/images/site/rocket_gen_img_107b11331-1784030037135.png"
                 alt="Πρατήριο υγραερίου κίνησης — αντλία autogas για οχήματα σε βενζινάδικο"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"

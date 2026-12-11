@@ -7,7 +7,7 @@ export default function ResellersHero() {
     <section className="relative min-h-[70vh] flex items-end overflow-hidden" aria-label="Χονδρική διάθεση υγραερίου σε μεταπωλητές">
       <div className="absolute inset-0 z-0">
         <AppImage
-          src="https://img.rocket.new/generatedImages/rocket_gen_img_4fe1284c5-1789724431537.png"
+          src="/assets/images/site/rocket_gen_img_4fe1284c5-1789724431537.png"
           alt="Βιομηχανικές εγκαταστάσεις αποθήκευσης — δεξαμενές υγραερίου σε λιμενική εγκατάσταση"
           fill
           priority
